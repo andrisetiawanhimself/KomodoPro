@@ -21,6 +21,14 @@
   - **Single & Multi-Pod Live Logs** with level filtering, Find-in-Log highlight (`Prev`/`Next`, `Ctrl+F`), line numbers, wrap, pause/follow, and export.
 - **Visual Standard**: Wisdom Blue & Dignity Gold with full Light & Dark Mode support.
 
+## Quick Download (Windows PowerShell)
+Download the latest `KomodoPro.exe` directly to your Desktop:
+```powershell
+Invoke-WebRequest -Uri "https://github.com/andrisetiawanhimself/KomodoPro/releases/latest/download/KomodoPro.exe" -OutFile "$env:USERPROFILE\Desktop\KomodoPro.exe"
+```
+
+> **Note for Windows Server 2019 / Windows 10 LTSC**: Requires [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) (already pre-installed on Windows 10/11 Desktop).
+
 ## Development & Build
 ```bash
 # 1. Install frontend dependencies & build
