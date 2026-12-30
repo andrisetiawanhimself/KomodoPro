@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-app: #f0f4f9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #e2ebf5;
+  --bg-sidebar: #043666;
+  --bg-sidebar-hover: #032b52;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-subtle: #cbd5e1;
+  --accent-navy: #043666;
+  --accent-gold: #bd944d;
+  --accent-gold-bright: #e9c170;
+  --log-bg: #ffffff;
+  --log-fg: #0f172a;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-app: #021529;
+  --bg-surface: #042240;
+  --bg-elevated: #083058;
+  --bg-sidebar: #011021;
+  --bg-sidebar-hover: #032b52;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-subtle: #113a66;
+  --accent-navy: #043666;
+  --accent-gold: #e9c170;
+  --accent-gold-bright: #f7d896;
+  --log-bg: #011021;
+  --log-fg: #e2e8f0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: Inter, 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(233, 193, 112, 0.6);
+}
+
+/* Hidden scrollbar while keeping wheel/trackpad scrolling */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Ensure native select option popups match Dark/Light theme */
+select option {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+}
